@@ -74,3 +74,7 @@ Contributions are welcome! If you have a new snippet to share, find a bug, or ha
 ## Disclaimer
 
 The snippets provided in this repository are for guidance and illustrative purposes. Always test code snippets thoroughly in a staging or development environment before deploying them to a live production website. Ensure they are compatible with your specific platform version, theme, and other installed plugins or scripts. The authors or contributors of this repository are not responsible for any issues that may arise from the use of these snippets.
+
+## License
+
+© 99Ways. Free to use under the [PolyForm Shield License 1.0.0](./LICENSE): you may use, change, and share these snippets for any purpose except providing a product that competes with them or with a product 99Ways provides using them. Code that comes from PostHog or other third parties keeps its original license.
